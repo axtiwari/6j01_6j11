@@ -34,8 +34,6 @@ You need to connect your Router's UART pins to any USB-to-TTL Adapter or ESP32 a
 https://github.com/the-diy-daddy/6j01_6j11/blob/main/uart_pins/uart_read.md
 
 
-**You can watch my UART videos: https://www.youtube.com/@the_diy_daddy**
-
 **Interrupt boot sequence and it will ask you for username and password** 
 
  **Default Credentials** 

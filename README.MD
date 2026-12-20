@@ -5,7 +5,6 @@
 [![Models](https://img.shields.io/badge/Models-6101%20%7C%206j01%20%7C%206j11-0078D4?style=flat-square)](#supported-models)
 [![Platform](https://img.shields.io/badge/Platform-MediaTek%20Filogic%20%2F%20OpenWrt-00B5E2?style=flat-square)](#supported-models)
 [![License](https://img.shields.io/badge/License-Custom%20Personal--Use-orange?style=flat-square)](./LICENSE)
-[![YouTube](https://img.shields.io/badge/YouTube-%40the__diy__daddy-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@the_diy_daddy)
 
 Commands, unlock guides, helper scripts, and UART pinout references for unlocking SSH and flashing **OpenWrt** on Jio AirFiber / JioRouter AX6000 (`6101`, `6j01`, and `6j11`) routers.
 
@@ -98,9 +97,8 @@ See [`uart_pins/uart_read.md`](./uart_pins/uart_read.md) for the full visual gal
 
 ---
 
-## Video Guides & Resources
+## Resources
 
-- **YouTube Channel:** [THE DIY DADDY (`@the_diy_daddy`)](https://www.youtube.com/@the_diy_daddy) — Full step-by-step SSH, UART, and OpenWrt setup tutorials
 - **Flashing Compatibility Master-Chart:** [the-diy-daddy.github.io/jidu-openwrt-flashing-guide](https://the-diy-daddy.github.io/jidu-openwrt-flashing-guide/)
 
 ---
